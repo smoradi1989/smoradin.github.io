@@ -2,92 +2,617 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sajjad Moradi | Researcher</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 1000px;
-            margin: 60px auto;
-            padding: 20px;
-            color: #333;
-            line-height: 1.7;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        nav {
-            margin-bottom: 60px;
-        }
+<title>Sajjad Moradi | Hydrogeology Researcher</title>
 
-        nav a {
-            margin-right: 20px;
-            color: #555;
-            text-decoration: none;
-        }
+<style>
+:root {
+    --blue: #315d78;
+    --dark: #263746;
+    --muted: #647481;
+    --light: #f5f8fa;
+    --line: #e5eaee;
+}
 
-        h1 {
-            font-size: 42px;
-            color: #222;
-        }
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        h2 {
-            margin-top: 45px;
-            color: #333;
-        }
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    line-height: 1.75;
+    background: white;
+}
 
-        .intro {
-            font-size: 19px;
-            color: #666;
-        }
+.container {
+    max-width: 1080px;
+    margin: auto;
+    padding: 0 30px;
+}
 
-        a {
-            color: #286c8e;
-        }
-    </style>
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+    max-width: 1080px;
+    margin: auto;
+    padding: 16px 30px;
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+/* HERO */
+
+.hero {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 45px;
+    align-items: center;
+    padding: 75px 0 55px;
+}
+
+.portrait {
+    height: 330px;
+    background: linear-gradient(145deg,#dce8ee,#a9c1cf);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--blue);
+    font-size: 65px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+h1 {
+    font-size: 39px;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.subtitle {
+    color: var(--blue);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.tagline {
+    font-size: 21px;
+    font-weight: 500;
+    margin: 25px 0 12px;
+}
+
+.description {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.links {
+    margin-top: 22px;
+}
+
+.links a {
+    color: var(--blue);
+    margin-right: 17px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* QUICK INFORMATION */
+
+.quick-info {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 30px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.quick-info strong {
+    display: block;
+    font-size: 14px;
+}
+
+.quick-info span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 65px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+h2 {
+    font-size: 27px;
+    margin: 0 0 25px;
+}
+
+h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #53616d;
+}
+
+.section-intro {
+    max-width: 850px;
+}
+
+/* RESEARCH */
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.project {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.project-image {
+    height: 180px;
+    background: linear-gradient(135deg,#dce9ef,#b4cbd5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #315d78;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.project-content {
+    padding: 22px;
+}
+
+.project-content h3 {
+    color: var(--dark);
+}
+
+.project-content p {
+    font-size: 14px;
+}
+
+/* EXPERIENCE */
+
+.experience {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.date {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* PUBLICATIONS */
+
+.publication {
+    padding: 17px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.publication strong {
+    display: block;
+    color: var(--dark);
+}
+
+.publication span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.skill {
+    padding: 20px;
+    background: var(--light);
+    border-radius: 5px;
+}
+
+.skill h3 {
+    margin-top: 0;
+    color: var(--blue);
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--light);
+    padding: 35px;
+    border-radius: 5px;
+}
+
+.contact a {
+    color: var(--blue);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width:750px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-top: 40px;
+    }
+
+    .portrait {
+        max-width: 280px;
+        height: 280px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .quick-info {
+        grid-template-columns: 1fr;
+    }
+
+    .research-grid,
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-inner {
+        justify-content: center;
+        gap: 15px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <nav>
+<nav>
+    <div class="nav-inner">
         <a href="#about">About</a>
         <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
-    </nav>
+    </div>
+</nav>
 
-    <h1>Sajjad Moradi</h1>
+<main class="container">
 
-    <p class="intro">
-        Hydrogeologist | Groundwater Modelling |
-        Scientific Machine Learning
+<!-- INTRODUCTION -->
+
+<div class="hero">
+
+    <div class="portrait">
+        SM
+    </div>
+
+    <div>
+        <h1>Sajjad Moradi</h1>
+
+        <div class="subtitle">
+            Hydrogeology Researcher
+        </div>
+
+        <div class="tagline">
+            Understanding groundwater systems through
+            physics-based modelling and data science.
+        </div>
+
+        <p class="description">
+            My research interests focus on groundwater flow,
+            geological heterogeneity, hydrogeochemistry,
+            and the application of machine learning to
+            complex groundwater systems.
+        </p>
+
+        <div class="links">
+            <a href="#contact">Email me</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Google Scholar</a>
+            <a href="#">GitHub</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- QUICK INFORMATION -->
+
+<div class="quick-info">
+
+    <div>
+        <strong>Research focus</strong>
+        <span>Groundwater and Hydrogeology</span>
+    </div>
+
+    <div>
+        <strong>Computational methods</strong>
+        <span>Numerical Modelling · Machine Learning</span>
+    </div>
+
+    <div>
+        <strong>Scientific interests</strong>
+        <span>Groundwater Dynamics · Hydrochemistry</span>
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2>About</h2>
+
+    <div class="section-intro">
+
+        <p>
+            I am a hydrogeology researcher interested in
+            understanding groundwater systems and the
+            physical and geological processes controlling
+            groundwater flow and hydrochemistry.
+        </p>
+
+        <p>
+            My research interests include the influence of
+            geological structures and aquifer heterogeneity
+            on groundwater dynamics, groundwater modelling,
+            and the interaction between environmental
+            conditions and groundwater resources.
+        </p>
+
+        <p>
+            I am particularly interested in integrating
+            physical principles with data-driven approaches
+            to improve the understanding and prediction of
+            complex groundwater processes.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- RESEARCH -->
+
+<section id="research">
+
+    <h2>Research</h2>
+
+    <p class="section-intro">
+        My research interests involve combining
+        hydrogeological understanding, mathematical
+        modelling and computational methods to
+        investigate groundwater systems.
     </p>
+
+    <div class="research-grid">
+
+        <div class="project">
+            <div class="project-image">
+                Groundwater Flow
+            </div>
+            <div class="project-content">
+                <h3>Groundwater Flow and Geological Heterogeneity</h3>
+                <p>
+                    Investigating the influence of geological
+                    structures and heterogeneous formations
+                    on groundwater flow and aquifer behaviour.
+                </p>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-image">
+                Seawater Intrusion
+            </div>
+            <div class="project-content">
+                <h3>Seawater Intrusion in Coastal Aquifers</h3>
+                <p>
+                    Investigating saltwater movement and
+                    groundwater salinization under changing
+                    environmental and hydrological conditions.
+                </p>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-image">
+                Physics-Informed ML
+            </div>
+            <div class="project-content">
+                <h3>Physics-Informed Machine Learning</h3>
+                <p>
+                    Integrating physical equations and
+                    machine learning to improve the simulation
+                    and prediction of groundwater processes.
+                </p>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-image">
+                Climate and Groundwater
+            </div>
+            <div class="project-content">
+                <h3>Climate Change and Groundwater Dynamics</h3>
+                <p>
+                    Exploring how climate variability,
+                    precipitation and surface-water changes
+                    affect groundwater systems.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+    <h2>Academic Experience</h2>
+
+    <div class="experience">
+        <div class="date">Academic Research</div>
+        <h3>Hydrogeology and Groundwater Research</h3>
+        <p>
+            Research interests in groundwater flow,
+            hydrogeological processes and computational
+            modelling of aquifer systems.
+        </p>
+    </div>
+
+</section>
+
+<!-- PUBLICATIONS -->
+
+<section id="publications">
+
+    <h2>Selected Publications</h2>
 
     <p>
-        Welcome to my academic website.
-        I am interested in groundwater systems,
-        hydrogeology and scientific modelling.
+        My scientific publications and research outputs
+        will be presented in this section.
     </p>
 
-    <h2 id="about">About Me</h2>
+    <div class="publication">
+        <strong>Research publications</strong>
+        <span>Journal articles · Conference contributions</span>
+    </div>
+
     <p>
-        I am a researcher in hydrogeology with interests
-        in groundwater flow, geological structures,
-        and hydrogeochemical processes.
+        <a href="#" style="color:#315d78;">
+            Google Scholar Profile
+        </a>
     </p>
 
-    <h2 id="research">Research Interests</h2>
-    <ul>
-        <li>Groundwater Flow Modelling</li>
-        <li>Seawater Intrusion</li>
-        <li>Physics-Informed Machine Learning</li>
-        <li>Climate Change and Groundwater</li>
-    </ul>
+</section>
 
-    <h2 id="publications">Publications</h2>
-    <p>Research publications will be added here.</p>
+<!-- SKILLS -->
 
-    <h2 id="contact">Contact</h2>
-    <p>Email: Your academic email</p>
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill">
+            <h3>Programming</h3>
+            <p>Python · MATLAB · Scientific Computing</p>
+        </div>
+
+        <div class="skill">
+            <h3>Groundwater Modelling</h3>
+            <p>Groundwater Flow · Darcy's Law · Aquifer Analysis</p>
+        </div>
+
+        <div class="skill">
+            <h3>Machine Learning</h3>
+            <p>Physics-Informed ML · Data Analysis · Prediction</p>
+        </div>
+
+        <div class="skill">
+            <h3>Scientific Research</h3>
+            <p>Hydrogeochemistry · GIS · Remote Sensing · LaTeX</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BEYOND RESEARCH -->
+
+<section id="beyond">
+
+    <h2>Beyond Research</h2>
+
+    <p>
+        Outside my academic activities, I enjoy reading
+        scientific books, exploring nature, learning about
+        space and science, and playing chess.
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2>Let's Connect</h2>
+
+    <div class="contact">
+
+        <p>
+            I am interested in scientific collaborations,
+            research opportunities and discussions related
+            to hydrogeology and groundwater modelling.
+        </p>
+
+        <p>
+            Email: <a href="mailto:YOUR_EMAIL@example.com">
+            YOUR_EMAIL@example.com</a>
+        </p>
+
+        <p>
+            <a href="#">LinkedIn</a> |
+            <a href="#">Google Scholar</a> |
+            <a href="#">GitHub</a>
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    © 2026 Sajjad Moradi · Academic Website
+</footer>
 
 </body>
 </html>
