@@ -2,8 +2,9 @@
 # Replace SITE_ID after creating your site in Decap Turbo.
 backend:
   name: turbo-github
-  site_id: REPLACE_WITH_DECAP_TURBO_SITE_ID
-  repo: smoradi1989/smoradi1989.github.io
+  site_id: 143db9c2-3b38-49e5-b1c7-c6068723717f
+  repo: smoradi1989/smoradin.github.io
+
   branch: main
 
 media_folder: "assets/uploads"
