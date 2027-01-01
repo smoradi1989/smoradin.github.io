@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ site.data.profile.name }} | {{ site.data.profile.title }}</title>
+<style>
+:root{--blue:#315d78;--dark:#263746;--muted:#647481;--light:#f5f8fa;--line:#e5eaee}
+*{box-sizing:border-box;scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);line-height:1.75;background:#fff}
+.container{max-width:1080px;margin:auto;padding:0 30px}nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1080px;margin:auto;padding:16px 30px;display:flex;justify-content:flex-end;flex-wrap:wrap;gap:22px}
+nav a,.links a,a{color:var(--blue);text-decoration:none}nav a{color:var(--muted);font-size:14px}
+.hero{display:grid;grid-template-columns:280px 1fr;gap:45px;align-items:center;padding:75px 0 55px}
+.portrait{height:300px;background:linear-gradient(145deg,#dce8ee,#a9c1cf);display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:65px;font-weight:bold;border-radius:6px;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}.subtitle{color:var(--blue);font-size:17px;font-weight:600}.tagline{font-size:21px;margin:25px 0 12px}.description,p{color:#53616d}
+.links{margin-top:22px}.links a{margin-right:17px;font-size:14px;font-weight:600}.quick-info{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px 0;border-block:1px solid var(--line)}
+.quick-info strong{display:block;font-size:14px}.quick-info span{font-size:13px;color:var(--muted)}
+section{padding:60px 0;border-bottom:1px solid var(--line)}h1{font-size:39px;line-height:1.2;margin:0 0 12px}h2{font-size:27px;margin:0 0 25px}h3{font-size:19px;margin:0 0 8px}
+.section-intro{max-width:850px}.research-grid,.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:30px}
+.project,.innovation,.post{border:1px solid var(--line);border-radius:7px;overflow:hidden}.project-content{padding:22px}.project-image{width:100%;height:180px;object-fit:cover;background:linear-gradient(135deg,#dce9ef,#b4cbd5);display:flex;align-items:center;justify-content:center;color:var(--blue);font-weight:600}
+.innovation{padding:24px;margin:20px 0}.innovation-image{width:100%;max-height:440px;object-fit:contain;margin-top:15px}.action-link{display:inline-block;background:var(--blue);color:white;padding:10px 16px;border-radius:5px}
+.experience,.publication{padding:18px 0;border-bottom:1px solid var(--line)}.date{color:var(--blue);font-size:13px;font-weight:600}
+.skill{padding:20px;background:var(--light);border-radius:5px}.skill h3{color:var(--blue)}
+.post{padding:20px;margin:16px 0}.post img{width:100%;max-height:280px;object-fit:cover}.contact{background:var(--light);padding:30px;border-radius:6px}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:750px){.hero{grid-template-columns:1fr;gap:25px;padding-top:40px}.portrait{max-width:280px;height:280px}.quick-info,.research-grid,.skills{grid-template-columns:1fr}.nav-inner{justify-content:center;gap:14px}h1{font-size:32px}}
+</style></head><body>
+<nav><div class="nav-inner"><a href="{{ '/' | relative_url }}#about">About</a><a href="{{ '/' | relative_url }}#research">Research</a><a href="{{ '/' | relative_url }}#innovation">Innovation</a><a href="{{ '/' | relative_url }}#experience">Experience</a><a href="{{ '/' | relative_url }}#publications">Publications</a><a href="{{ '/' | relative_url }}#posts">News</a><a href="{{ '/' | relative_url }}#skills">Skills</a><a href="{{ '/' | relative_url }}#contact">Contact</a></div></nav>
+{{ content }}<footer>© {{ site.time | date: "%Y" }} {{ site.data.profile.name }} · Academic Website · <a href="{{ '/admin/' | relative_url }}">Admin</a></footer>
+</body></html>

@@ -1,0 +1,20 @@
+- title: Groundwater Flow and Geological Heterogeneity
+  category: Groundwater flow
+  description: Investigating the influence of geological structures and heterogeneous formations on groundwater flow and aquifer behaviour.
+  image: ""
+  url: ""
+- title: Seawater Intrusion in Coastal Aquifers
+  category: Salinization
+  description: Investigating saltwater movement and groundwater salinization under changing environmental and hydrological conditions.
+  image: ""
+  url: ""
+- title: Physics-Informed Machine Learning
+  category: Computational methods
+  description: Integrating physical equations and machine learning to improve the simulation and prediction of groundwater processes.
+  image: ""
+  url: ""
+- title: Climate Change and Groundwater Dynamics
+  category: Climate
+  description: Exploring how climate variability, precipitation and surface-water changes affect groundwater systems.
+  image: ""
+  url: ""

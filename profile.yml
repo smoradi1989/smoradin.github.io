@@ -1,0 +1,21 @@
+name: Sajjad Moradi
+title: Hydrogeology Researcher
+tagline: Understanding groundwater systems through physics-based modelling and data science.
+summary: My research interests focus on groundwater flow, geological heterogeneity, hydrogeochemistry, and the application of machine learning to complex groundwater systems.
+photo: ""
+links:
+  - label: Email me
+    url: "mailto:YOUR_EMAIL@example.com"
+  - label: LinkedIn
+    url: "#"
+  - label: Google Scholar
+    url: "#"
+  - label: GitHub
+    url: "https://github.com/smoradi1989"
+highlights:
+  - label: Research focus
+    value: Groundwater and Hydrogeology
+  - label: Computational methods
+    value: Numerical Modelling · Machine Learning
+  - label: Scientific interests
+    value: Groundwater Dynamics · Hydrochemistry
